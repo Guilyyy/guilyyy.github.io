@@ -1,0 +1,13 @@
+{
+  "name": "TEX ELEC",
+  "short_name": "TEX ELEC",
+  "description": "Artisan électricien à Tigy et dans le Loiret",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1720",
+  "theme_color": "#0B1720",
+  "icons": [
+    { "src": "/icons/favicon-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/favicon-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

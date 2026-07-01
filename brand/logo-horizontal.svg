@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-labelledby="title">
+  <title id="title">TEX ELEC</title>
+  <g fill="none" stroke="#72E38A" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 61h30l12-18 17 34 19-52 18 36h24" stroke-width="7"/>
+    <path d="M318 61h26l16-18v-18h24v18l18 18" stroke-width="6"/>
+    <path d="M367 24v-9m12 9v-9" stroke-width="5"/>
+  </g>
+  <text x="148" y="60" fill="#F7FAF8" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" letter-spacing="2">TEX ELEC</text>
+  <text x="150" y="82" fill="#72E38A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">ÉLECTRICITÉ GÉNÉRALE</text>
+</svg>
+

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-labelledby="title">
+  <title id="title">TEX ELEC</title>
+  <rect width="260" height="260" rx="36" fill="#0B1720"/>
+  <path d="M42 100h46l20-42 25 78 26-56h47" fill="none" stroke="#72E38A" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="130" y="184" text-anchor="middle" fill="#F7FAF8" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" letter-spacing="2">TEX ELEC</text>
+  <text x="130" y="214" text-anchor="middle" fill="#72E38A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">ARTISAN ÉLECTRICIEN</text>
+</svg>
